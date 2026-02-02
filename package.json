@@ -1,0 +1,51 @@
+{
+  "name": "@whyujjwal/stackgen",
+  "version": "1.0.0",
+  "description": "Generate production-ready, AI-friendly project scaffolds in under 2 minutes",
+  "bin": {
+    "stackgen": "./bin/scaffold.js",
+    "scaffold": "./bin/scaffold.js"
+  },
+  "scripts": {
+    "postinstall": "node scripts/postinstall.js",
+    "preuninstall": "node scripts/preuninstall.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/whyujjwal/stackgen.git"
+  },
+  "keywords": [
+    "scaffold",
+    "generator",
+    "boilerplate",
+    "template",
+    "cli",
+    "react",
+    "node",
+    "express",
+    "fastapi",
+    "python",
+    "docker",
+    "ai-friendly",
+    "llm"
+  ],
+  "author": "Ujjwal Raj",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/whyujjwal/stackgen/issues"
+  },
+  "homepage": "https://github.com/whyujjwal/stackgen#readme",
+  "os": [
+    "darwin",
+    "linux",
+    "win32"
+  ],
+  "cpu": [
+    "x64",
+    "arm64"
+  ],
+  "files": [
+    "bin/",
+    "scripts/"
+  ]
+}
